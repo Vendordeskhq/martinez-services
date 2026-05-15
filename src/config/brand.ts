@@ -14,10 +14,10 @@
 
 export const brand = {
   // ── Site Identity ──────────────────────────────────────────────────────────
-  name: 'Small Business Starter',
+  name: 'Martinez Services AC',
   tagline: 'Professional service you can trust.',
   description:
-    'A fast, mobile-first small-business website template built with Astro 6 and Tailwind v4. Fully customisable for any trade or service business.',
+    'Residential & commercial HVAC installation, repairs, and refrigeration. Fast, reliable, and honest service — backed by over a decade of experience in the DFW metroplex.',
   url: 'https://example.com',
   locale: 'en_US',
 

@@ -11,28 +11,28 @@
  */
 
 export const client = {
-  name: 'Small Business Starter',
-  email: 'hello@example.com',
-  phoneForTel: '555-867-5309',
-  phoneFormatted: '(555) 867-5309',
+  name: 'Martinez Services AC',
+  email: 'angel@martinezservicesas.com',
+  phoneForTel: '817-902-4033',
+  phoneFormatted: '(817) 902-4033',
   /** Business / contractor license number. Displayed in the header and footer
    *  as a trust signal. Set to an empty string to hide it. */
   license: 'Lic# 123456',
   address: {
-    lineOne: '123 Main Street',
-    lineTwo: 'Suite 100',
-    city: 'Denver',
-    state: 'CO',
-    zip: '80206',
+    lineOne: 'Serving the entire DFW metroplex',
+    lineTwo: 'Dallas – Fort Worth, TX',
+    city: 'Dallas',
+    state: 'TX',
+    zip: '75014',
     country: 'US',
-    mapLink: 'https://maps.app.goo.gl/example',
+    mapLink: 'https://maps.app.goo.gl/XwaL7TmQBjZiAPQY8',
   },
   socials: {
     facebook: 'https://www.facebook.com/',
     instagram: 'https://www.instagram.com/',
     google: 'https://www.google.com/maps',
   },
-  domain: 'https://www.example.com',
+  domain: 'https:martinezservicesac.com',
 } as const;
 
 export type Client = typeof client;
